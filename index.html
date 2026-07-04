@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vrushali Patil | Cyber-Minimalist Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&amp;family=Inter:wght@400;500;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#3b2f00",
+                        "surface-container": "#192122",
+                        "on-primary-fixed-variant": "#004f53",
+                        "inverse-primary": "#00696f",
+                        "primary-fixed-dim": "#00dce6",
+                        "on-error": "#690005",
+                        "on-surface-variant": "#b9cacb",
+                        "surface-bright": "#333b3b",
+                        "outline": "#849495",
+                        "surface-container-low": "#151d1e",
+                        "surface-container-lowest": "#081010",
+                        "on-tertiary-fixed-variant": "#554500",
+                        "on-secondary-fixed-variant": "#6800b4",
+                        "tertiary": "#fff6e4",
+                        "surface-tint": "#00dce6",
+                        "background": "#0d1515",
+                        "surface-container-highest": "#2e3637",
+                        "primary": "#e0fdff",
+                        "on-background": "#dce4e4",
+                        "error": "#ffb4ab",
+                        "outline-variant": "#3a494b",
+                        "tertiary-fixed": "#ffe173",
+                        "surface-variant": "#2e3637",
+                        "on-primary-fixed": "#002022",
+                        "on-secondary-fixed": "#2c0051",
+                        "primary-container": "#00f2fe",
+                        "secondary": "#ddb8ff",
+                        "secondary-fixed-dim": "#ddb8ff",
+                        "on-secondary-container": "#dfbcff",
+                        "on-surface": "#dce4e4",
+                        "on-secondary": "#490080",
+                        "on-tertiary-fixed": "#221b00",
+                        "tertiary-fixed-dim": "#e8c423",
+                        "on-error-container": "#ffdad6",
+                        "on-primary-container": "#006a70",
+                        "tertiary-container": "#fed83a",
+                        "surface-container-high": "#232b2c",
+                        "error-container": "#93000a",
+                        "on-primary": "#00373a",
+                        "on-tertiary-container": "#725e00",
+                        "surface": "#0d1515",
+                        "surface-dim": "#0d1515",
+                        "secondary-container": "#7c03d3",
+                        "secondary-fixed": "#f0dbff",
+                        "inverse-on-surface": "#2a3232",
+                        "inverse-surface": "#dce4e4",
+                        "primary-fixed": "#6ff6ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "margin-desktop": "40px",
+                        "margin-mobile": "16px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Sora"],
+                        "display-lg": ["Sora"],
+                        "body-lg": ["Inter"],
+                        "display-lg-mobile": ["Sora"],
+                        "caption": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-mono": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400"}],
+                        "display-lg-mobile": ["36px", {"lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "caption": ["12px", {"lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400"}],
+                        "label-mono": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #0d1515;
+            color: #dce4e4;
+            scroll-behavior: smooth;
+        }
+        /* Custom Neon Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #081010; }
+        ::-webkit-scrollbar-thumb { background: #00dce6; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #6ff6ff; }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: rgba(0, 220, 230, 0.3);
+            background: rgba(255, 255, 255, 0.08);
+            transform: translateY(-4px);
+        }
+        .glow-button {
+            transition: box-shadow 0.3s ease;
+        }
+        .glow-button:hover {
+            box-shadow: 0 0 20px rgba(0, 220, 230, 0.4);
+        }
+        .typing-container::after {
+            content: '|';
+            animation: blink 1s infinite;
+        }
+        @keyframes blink { 50% { opacity: 0; } }
+        
+        .tab-active {
+            color: #00dce6;
+            border-bottom: 2px solid #00dce6;
+        }
+        
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Tilt effect perspective */
+        .tilt-card { transform-style: preserve-3d; perspective: 1000px; }
+        .tilt-card-inner { transition: transform 0.1s; }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+<!-- Fixed Background Shader -->
+<!-- STITCH_SHADER_START:ANIMATION_2 class="fixed inset-0 w-full h-full z-[-1] opacity-40 pointer-events-none" -->
+<div class="fixed inset-0 w-full h-full z-[-1] opacity-40 pointer-events-none" style="display:block;">
+<canvas id="shader-canvas-ANIMATION_2" style="display:block;width:100%;height:100%"></canvas>
+<script>
+(function() {
+  const canvas = document.getElementById('shader-canvas-ANIMATION_2');
+
+  // Sync the WebGL drawing-buffer size with the CSS-driven layout size.
+  // This fires on initial layout and whenever the element is resized.
+  function syncSize() {
+    const w = canvas.clientWidth  || 1280;
+    const h = canvas.clientHeight || 720;
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width  = w;
+      canvas.height = h;
+    }
+  }
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(syncSize).observe(canvas);
+  }
+  syncSize();
+
+  const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+  if (!gl) return;
+  const vs = `attribute vec2 a_position;
+varying vec2 v_texCoord;
+void main() {
+  v_texCoord = a_position * 0.5 + 0.5;
+  gl_Position = vec4(a_position, 0.0, 1.0);
+}`;
+  const fs = `precision highp float;
+
+uniform float u_time;
+uniform vec2 u_resolution;
+uniform vec2 u_mouse;
+varying vec2 v_texCoord;
+
+// Simplex 2D noise
+vec3 permute(vec3 x) { return mod(((x*34.0)+1.0)*x, 289.0); }
+
+float snoise(vec2 v){
+  const vec4 C = vec4(0.211324865405187, 0.366025403784439,
+           -0.577350269189626, 0.024390243902439);
+  vec2 i  = floor(v + dot(v, C.yy) );
+  vec2 x0 = v -   i + dot(i, C.xx);
+  vec2 i1;
+  i1 = (x0.x > x0.y) ? vec2(1.0, 0.0) : vec2(0.0, 1.0);
+  vec4 x12 = x0.xyxy + C.xxzz;
+  x12.xy -= i1;
+  i = mod(i, 289.0);
+  vec3 p = permute( permute( i.y + vec3(0.0, i1.y, 1.0 ))
+  + i.x + vec3(0.0, i1.x, 1.0 ));
+  vec3 m = max(0.5 - vec3(dot(x0,x0), dot(x12.xy,x12.xy),
+    dot(x12.zw,x12.zw)), 0.0);
+  m = m*m ;
+  m = m*m ;
+  vec3 x = 2.0 * fract(p * C.www) - 1.0;
+  vec3 h = abs(x) - 0.5;
+  vec3 a0 = x - floor(x + 0.5);
+  float m1 = 1.79284291400159 - 0.85373472095314 * ( a0*a0 + h*h );
+  vec3 g;
+  g.x  = a0.x  * x0.x  + h.x  * x0.y;
+  g.yz = a0.yz * x12.xz + h.yz * x12.yw;
+  return 130.0 * dot(m * g, vec3(m1));
+}
+
+void main() {
+    vec2 uv = v_texCoord;
+    vec2 mouse = u_mouse / u_resolution;
+    
+    // Background obsidian base
+    vec3 color = vec3(0.043, 0.059, 0.098); // #0B0F19
+    
+    // Create flowing neon gradients
+    float n1 = snoise(uv * 2.0 + u_time * 0.1);
+    float n2 = snoise(uv * 3.0 - u_time * 0.05 + mouse * 0.5);
+    
+    // Primary Neon Teal Accent (#00F2FE)
+    vec3 teal = vec3(0.0, 0.95, 0.99);
+    // Secondary Electric Violet (#9333EA)
+    vec3 violet = vec3(0.57, 0.2, 0.92);
+    
+    float glow = smoothstep(0.4, 0.6, n1 * n2);
+    color = mix(color, teal, glow * 0.15);
+    
+    float pulse = 0.5 + 0.5 * sin(u_time * 0.5);
+    color += violet * smoothstep(0.7, 1.0, n2) * 0.1 * pulse;
+    
+    // Vignette
+    float dist = distance(uv, vec2(0.5));
+    color *= smoothstep(1.2, 0.4, dist);
+    
+    gl_FragColor = vec4(color, 1.0);
+}`;
+  function cs(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    return s;
+  }
+  const prog = gl.createProgram();
+  gl.attachShader(prog, cs(gl.VERTEX_SHADER, vs));
+  gl.attachShader(prog, cs(gl.FRAGMENT_SHADER, fs));
+  gl.linkProgram(prog);
+  gl.useProgram(prog);
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+  const pos = gl.getAttribLocation(prog, 'a_position');
+  gl.enableVertexAttribArray(pos);
+  gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0);
+  const uTime = gl.getUniformLocation(prog, 'u_time');
+  const uRes = gl.getUniformLocation(prog, 'u_resolution');
+  const uMouse = gl.getUniformLocation(prog, 'u_mouse');
+
+  // u_mouse is in pixel coordinates matching u_resolution (ShaderToy convention).
+  // Shaders that need normalized coords should use: u_mouse / u_resolution.
+  let mouse = { x: canvas.width / 2, y: canvas.height / 2 };
+  window.addEventListener('mousemove', (event) => {
+    const rect = canvas.getBoundingClientRect();
+    if (rect.width && rect.height) {
+      const nx = (event.clientX - rect.left) / rect.width;
+      const ny = 1.0 - (event.clientY - rect.top) / rect.height;
+      mouse.x = nx * canvas.width;
+      mouse.y = ny * canvas.height;
+    }
+  });
+
+  function render(t) {
+    if (typeof ResizeObserver === 'undefined') syncSize();
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    if (uTime) gl.uniform1f(uTime, t * 0.001);
+    if (uRes) gl.uniform2f(uRes, canvas.width, canvas.height);
+    if (uMouse) gl.uniform2f(uMouse, mouse.x, mouse.y);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    requestAnimationFrame(render);
+  }
+  render(0);
+})();
+</script>
+</div>
+<!-- STITCH_SHADER_END:ANIMATION_2 -->
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/40 backdrop-blur-xl border-b border-white/10 shadow-[0_0_15px_rgba(0,220,230,0.1)]">
+<div class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto">
+<span class="font-display-lg text-headline-md bg-gradient-to-r from-primary-fixed-dim to-secondary bg-clip-text text-transparent font-bold">VRUSHALI PATIL</span>
+<div class="hidden md:flex gap-8 font-label-mono text-label-mono uppercase tracking-widest">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#work">Work</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#skills">Skills</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#experience">Experience</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#about">About</a>
+</div>
+<a class="bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-label-mono text-label-mono uppercase tracking-widest active:scale-95 transition-transform" href="#connect">Connect</a>
+</div>
+</nav>
+<main class="mt-24 space-y-32">
+<!-- Hero Section -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto flex flex-col md:flex-row items-center gap-12 min-h-[819px]" id="hero">
+<div class="flex-1 space-y-6">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-primary font-label-mono text-caption">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-fixed-dim opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary-fixed-dim"></span>
+</span>
+                    Available for Software Engineering Opportunities
+                </div>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg leading-tight">
+                    Hi, I'm <span class="bg-gradient-to-r from-primary-fixed-dim to-secondary bg-clip-text text-transparent">Vrushali Patil</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                    Computer Science &amp; Engineering Student | Full-Stack Developer &amp; Java Enthusiast. Crafting scalable web solutions with precision and modern aesthetics.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="glow-button bg-gradient-to-r from-primary-fixed-dim to-secondary text-on-primary px-8 py-4 rounded-xl font-bold transition-all">View Work</button>
+<button class="px-8 py-4 rounded-xl border border-primary-fixed-dim/30 hover:bg-primary-fixed-dim/5 text-primary-fixed-dim transition-all">Download Resume</button>
+</div>
+</div>
+<div class="flex-1 w-full md:w-auto">
+<div class="glass-card p-6 rounded-2xl border-white/10 font-label-mono text-label-mono leading-relaxed shadow-2xl">
+<div class="flex gap-2 mb-4">
+<div class="w-3 h-3 rounded-full bg-error"></div>
+<div class="w-3 h-3 rounded-full bg-tertiary-fixed-dim"></div>
+<div class="w-3 h-3 rounded-full bg-primary-fixed-dim"></div>
+</div>
+<div class="text-secondary">const <span class="text-primary-fixed-dim">developer</span> = {</div>
+<div class="pl-4">
+<span class="text-secondary">name:</span> <span class="text-tertiary-fixed">'Vrushali'</span>,
+                    </div>
+<div class="pl-4">
+<span class="text-secondary">status:</span> <span class="text-tertiary-fixed">'Innovating'</span>,
+                    </div>
+<div class="pl-4">
+<span class="text-secondary">coreStack:</span> [
+                        <div class="pl-4">
+<span class="text-tertiary-fixed">'Java'</span>, <span class="text-tertiary-fixed">'MERN'</span>, <span class="text-tertiary-fixed">'PHP'</span>
+</div>
+                        ],
+                    </div>
+<div class="pl-4">
+<span class="text-secondary">education:</span> <span class="text-tertiary-fixed">'B.Tech CSE'</span>
+</div>
+<div class="text-secondary">};</div>
+<div class="mt-4 typing-container text-primary-fixed-dim">Initializing creative engine...</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto fade-in-section" id="about">
+<h2 class="font-display-lg text-headline-md mb-12 text-center">About Me</h2>
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div class="relative group">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary-fixed-dim to-secondary rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+<div class="relative bg-surface rounded-2xl overflow-hidden aspect-square border border-white/10">
+<img class="w-full h-full object-cover" data-alt="A professional portrait of a female software engineer with a minimalist tech background, soft cinematic lighting with cyan and violet accents, reflecting a cyber-minimalist aesthetic. High quality digital photography, sharp focus on features, sophisticated and modern professional vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCz75gVyKd08Yty2ihEAvx4OLVSJR3k7rNKLK2R3KXXL8c5L7nI-n4nDXHLVHjXIV2sWxvF9X8x_97ilhDcRk0NZ-Yu5vOobIf5Ff6Z3_XgGAD2v8sVbSMCr3BlaSjNdnOdPcPygHSpapl3dYWp0XbPf67hL5-mCVLzARIDwSYZRb14yPQo5IUgGSn6hc8ev2ZHHodFxycCY3OqOgvMk9VYWaL7Bozgw-KBxy1pUnMJ2VnoGGTSFqjY8w"/>
+</div>
+</div>
+<div class="space-y-8">
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Transitioning from a stellar 90.29% in my Diploma to maintaining an 8.89 CGPA at RIT, my journey has been fueled by a passion for solving complex problems through code. Based in Sangli, I bridge the gap between academic excellence and real-world implementation.
+                    </p>
+<div class="grid grid-cols-3 gap-4">
+<div class="glass-card p-4 rounded-xl text-center">
+<div class="text-primary-fixed-dim font-display-lg text-headline-md">8.89</div>
+<div class="font-label-mono text-caption uppercase text-on-surface-variant">B.Tech CGPA</div>
+</div>
+<div class="glass-card p-4 rounded-xl text-center">
+<div class="text-secondary font-display-lg text-headline-md">90%</div>
+<div class="font-label-mono text-caption uppercase text-on-surface-variant">Diploma</div>
+</div>
+<div class="glass-card p-4 rounded-xl text-center">
+<div class="text-primary-fixed-dim font-display-lg text-headline-md">4+</div>
+<div class="font-label-mono text-caption uppercase text-on-surface-variant">Projects</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto fade-in-section" id="skills">
+<h2 class="font-display-lg text-headline-md mb-12 text-center">Tech Stack</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+<!-- Languages -->
+<div class="glass-card p-6 rounded-2xl space-y-4">
+<span class="material-symbols-outlined text-primary-fixed-dim text-3xl">code</span>
+<h3 class="font-headline-md text-body-lg font-bold">Languages</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-white/5 rounded-full text-caption border border-white/10 hover:border-primary-fixed-dim transition-all hover:-translate-y-1">Java</span>
+<span class="px-3 py-1 bg-white/5 rounded-full text-caption border border-white/10 hover:border-primary-fixed-dim transition-all hover:-translate-y-1">PHP</span>
+<span class="px-3 py-1 bg-white/5 rounded-full text-caption border border-white/10 hover:border-primary-fixed-dim transition-all hover:-translate-y-1">C++</span>
+<span class="px-3 py-1 bg-white/5 rounded-full text-caption border border-white/10 hover:border-primary-fixed-dim transition-all hover:-translate-y-1">JavaScript</span>
+</div>
+</div>
+<!-- Frameworks -->
+<div class="glass-card p-6 rounded-2xl space-y-4">
+<span class="material-symbols-outlined text-secondary text-3xl">layers</span>
+<h3 class="font-headline-md text-body-lg font-bold">Frameworks</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-white/5 rounded-full text-caption border border-white/10 hover:border-secondary transition-all hover:-translate-y-1">React.js</span>
+<span class="px-3 py-1 bg-white/5 rounded-full text-caption border border-white/10 hover:border-secondary transition-all hover:-translate-y-1">Node.js</span>
+<span class="px-3 py-1 bg-white/5 rounded-full text-caption border border-white/10 hover:border-secondary transition-all hover:-translate-y-1">Express</span>
+<span class="px-3 py-1 bg-white/5 rounded-full text-caption border border-white/10 hover:border-secondary transition-all hover:-translate-y-1">Tailwind</span>
+</div>
+</div>
+<!-- Databases -->
+<div class="glass-card p-6 rounded-2xl space-y-4">
+<span class="material-symbols-outlined text-primary-fixed-dim text-3xl">database</span>
+<h3 class="font-headline-md text-body-lg font-bold">Databases</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-white/5 rounded-full text-caption border border-white/10 hover:border-primary-fixed-dim transition-all hover:-translate-y-1">MySQL</span>
+<span class="px-3 py-1 bg-white/5 rounded-full text-caption border border-white/10 hover:border-primary-fixed-dim transition-all hover:-translate-y-1">MongoDB</span>
+<span class="px-3 py-1 bg-white/5 rounded-full text-caption border border-white/10 hover:border-primary-fixed-dim transition-all hover:-translate-y-1">PostgreSQL</span>
+</div>
+</div>
+<!-- Tools -->
+<div class="glass-card p-6 rounded-2xl space-y-4">
+<span class="material-symbols-outlined text-secondary text-3xl">terminal</span>
+<h3 class="font-headline-md text-body-lg font-bold">Tools</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-white/5 rounded-full text-caption border border-white/10 hover:border-secondary transition-all hover:-translate-y-1">Git</span>
+<span class="px-3 py-1 bg-white/5 rounded-full text-caption border border-white/10 hover:border-secondary transition-all hover:-translate-y-1">Postman</span>
+<span class="px-3 py-1 bg-white/5 rounded-full text-caption border border-white/10 hover:border-secondary transition-all hover:-translate-y-1">Docker</span>
+</div>
+</div>
+<!-- Soft Skills -->
+<div class="glass-card p-6 rounded-2xl space-y-4">
+<span class="material-symbols-outlined text-primary-fixed-dim text-3xl">psychology</span>
+<h3 class="font-headline-md text-body-lg font-bold">Soft Skills</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-white/5 rounded-full text-caption border border-white/10 hover:border-primary-fixed-dim transition-all hover:-translate-y-1">Leadership</span>
+<span class="px-3 py-1 bg-white/5 rounded-full text-caption border border-white/10 hover:border-primary-fixed-dim transition-all hover:-translate-y-1">Communication</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Timeline -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-3xl mx-auto fade-in-section" id="experience">
+<h2 class="font-display-lg text-headline-md mb-12 text-center">Journey</h2>
+<div class="space-y-12 relative before:absolute before:left-[17px] before:top-0 before:bottom-0 before:w-px before:bg-white/10">
+<div class="relative pl-12 group">
+<div class="absolute left-0 top-1 w-[34px] h-[34px] bg-background border-2 border-primary-fixed-dim rounded-full flex items-center justify-center z-10 group-hover:bg-primary-fixed-dim transition-colors">
+<span class="material-symbols-outlined text-sm group-hover:text-background">work</span>
+</div>
+<div class="glass-card p-6 rounded-2xl">
+<span class="font-label-mono text-caption text-primary-fixed-dim">May 2025 — June 2025</span>
+<h3 class="font-headline-md text-body-lg font-bold mt-2">Full Stack Intern</h3>
+<p class="text-on-surface-variant mb-4">CodeAlpha</p>
+<p class="font-body-md text-on-surface-variant">Working on end-to-end web applications, focusing on scalable architecture and modern user interfaces.</p>
+</div>
+</div>
+<div class="relative pl-12 group">
+<div class="absolute left-0 top-1 w-[34px] h-[34px] bg-background border-2 border-secondary rounded-full flex items-center justify-center z-10 group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-sm group-hover:text-background">smartphone</span>
+</div>
+<div class="glass-card p-6 rounded-2xl">
+<span class="font-label-mono text-caption text-secondary">June 2023 — July 2023</span>
+<h3 class="font-headline-md text-body-lg font-bold mt-2">App Development Intern</h3>
+<p class="text-on-surface-variant mb-4">iGap Technologies</p>
+<p class="font-body-md text-on-surface-variant">Collaborated on mobile application workflows and UI components, gaining hands-on experience in the software development lifecycle.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Bento Grid -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto fade-in-section" id="work">
+<h2 class="font-display-lg text-headline-md mb-12 text-center">Featured Projects</h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Project 1 -->
+<div class="md:col-span-8 tilt-card">
+<div class="tilt-card-inner glass-card p-0 rounded-3xl overflow-hidden h-full group">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A sophisticated web dashboard for a modern cafe, showcasing a clean user interface with PHP and MySQL integration. The visual style is minimalist with dark mode elements and warm neon accents, reflecting a premium food service management experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0tU8xfqk_iX9C8FImKRuqWHDlpUZs0fnl57Egt8JNSyoEpNIBUX8B5n5ESfDO9sjnm8koLMrYVABFAvZGDy0xZagmAc40KnfpHOUdxPBnOK-7KMW4yeWkalTNZ7j2ZQKnDWB2ogTtHwf29l37l-T1f_SV35E4K4eqoiJY-JrtyNotMxh7zF63A2GJJf33_hslu_7YOVB-hpfXlbiI4VuLyw1o6I7N7-VKPdrYEONx8mBD22vzCX-KAA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<span class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-caption font-label-mono uppercase">PHP | MySQL</span>
+</div>
+</div>
+<div class="p-8">
+<h3 class="font-display-lg text-headline-md mb-2">Bhausaheb Cafe Website</h3>
+<p class="text-on-surface-variant font-body-md mb-6">A comprehensive cafe management solution featuring online ordering, dynamic menu updates, and administrative dashboard.</p>
+<a class="inline-flex items-center gap-2 text-primary-fixed-dim font-label-mono uppercase tracking-widest hover:gap-4 transition-all" href="#">Explore Case Study <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="md:col-span-4 tilt-card">
+<div class="tilt-card-inner glass-card p-0 rounded-3xl overflow-hidden h-full group">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A futuristic movie ticket booking application interface, featuring high-contrast neon purple and blue color schemes. The design emphasizes cinematic visuals, poster-driven layouts, and seamless transactional flows for the MERN stack." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcWPJqMVDOaFnvGTSuKXR9S572EfNiL5P1fwZNelqVwQ12vD6zJn6BOwvg2Jf7vqzfLjqRfVkUPMpYA5o9s_y4dTcXV-i4B3wdTLEbmwvxp8SKHD1DmO8M8RpDY60meKcrRHsiRF5Osac79DTgfb5exPxpw_fNnJhBYj5ydZ52LRN9KtpX7ZRRitUQL9lw83pUH28WGFJrbOunXWpVv4XvYTvgjiSg-x9TtwX2-H2ed1GOBTeAsQD4-Q"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-caption font-label-mono uppercase">MERN Stack</span>
+</div>
+</div>
+<div class="p-8">
+<h3 class="font-headline-md text-headline-md mb-2">Movie Booking</h3>
+<p class="text-on-surface-variant font-body-md mb-6">Seamless movie discovery and seat reservation system with real-time seat mapping.</p>
+<a class="inline-flex items-center gap-2 text-secondary font-label-mono uppercase tracking-widest hover:gap-4 transition-all" href="#">View Demo <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="md:col-span-12 tilt-card">
+<div class="tilt-card-inner glass-card flex flex-col md:flex-row p-0 rounded-3xl overflow-hidden group">
+<div class="md:w-1/2 relative h-64 md:h-auto overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="An advanced restaurant management system interface built with Java and JDBC. The UI features detailed analytic charts, table layout visualizations, and inventory management modules, maintaining a sleek professional dark mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVd8P9jdWa7tBK_NpN3WUvC3CcAk115n5kJZLb7iHY8B_nAddU-a2WLmEybgSpZkyKGl3dEgx0FWyiticq9gF4nrind3kwUBAUsY5q0TjXUp8OP3vkdMkIQiQVZ2z57oOOz7_wdpw9MtFje0loQPzLKydhkrhMmddqKkUOlLJnfdarIUEFCRBt51uU09mg2XclIaUA2eON9JXim9IPfO-YK2TB7G04x4xHOg64xsq3kelkpSZ65UGtEQ"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background to-transparent hidden md:block"></div>
+</div>
+<div class="md:w-1/2 p-12 flex flex-col justify-center">
+<div class="mb-4">
+<span class="bg-primary-fixed-dim/20 text-primary-fixed-dim px-3 py-1 rounded-full text-caption font-label-mono uppercase">Java | JDBC | SQL</span>
+</div>
+<h3 class="font-display-lg text-headline-md mb-4">Restaurant Management System</h3>
+<p class="text-on-surface-variant font-body-lg mb-8">Robust desktop application for managing restaurant operations, inventory tracking, and sales reporting with high-performance Java backend.</p>
+<div class="flex gap-4">
+<a class="material-symbols-outlined p-3 glass-card rounded-full hover:text-primary-fixed-dim transition-colors" href="#">link</a>
+<a class="material-symbols-outlined p-3 glass-card rounded-full hover:text-primary-fixed-dim transition-colors" href="#">code</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Accomplishments Switcher -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-4xl mx-auto fade-in-section">
+<h2 class="font-display-lg text-headline-md mb-12 text-center">Credentials &amp; Success</h2>
+<div class="flex justify-center gap-8 mb-12 border-b border-white/10 font-label-mono text-label-mono uppercase">
+<button class="pb-4 tab-active transition-all cursor-pointer" id="tab-education" onclick="switchTab('education')">Education</button>
+<button class="pb-4 text-on-surface-variant hover:text-primary transition-all cursor-pointer" id="tab-certifications" onclick="switchTab('certifications')">Certifications</button>
+<button class="pb-4 text-on-surface-variant hover:text-primary transition-all cursor-pointer" id="tab-achievements" onclick="switchTab('achievements')">Achievements</button>
+</div>
+<div class="space-y-6" id="content-education">
+<div class="glass-card p-6 rounded-2xl flex justify-between items-center">
+<div>
+<h4 class="font-bold text-body-lg">Rajarambapu Institute of Technology</h4>
+<p class="text-on-surface-variant">B.Tech in Computer Science &amp; Engineering</p>
+</div>
+<span class="text-primary-fixed-dim font-label-mono">8.89 CGPA</span>
+</div>
+<div class="glass-card p-6 rounded-2xl flex justify-between items-center">
+<div>
+<h4 class="font-bold text-body-lg">Government Polytechnic, Miraj</h4>
+<p class="text-on-surface-variant">Diploma in Computer Engineering</p>
+</div>
+<span class="text-primary-fixed-dim font-label-mono">90.29%</span>
+</div>
+</div>
+<div class="hidden space-y-4" id="content-certifications">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="glass-card p-4 rounded-xl border-l-4 border-primary-fixed-dim">
+<div class="text-primary-fixed-dim font-label-mono text-caption">NPTEL</div>
+<h4 class="font-bold">Elite Certificate</h4>
+</div>
+<div class="glass-card p-4 rounded-xl border-l-4 border-secondary">
+<div class="text-secondary font-label-mono text-caption">NASSCOM</div>
+<h4 class="font-bold">Data Science Professional</h4>
+</div>
+<div class="glass-card p-4 rounded-xl border-l-4 border-primary-fixed-dim">
+<div class="text-primary-fixed-dim font-label-mono text-caption">Google</div>
+<h4 class="font-bold">AI/ML Fundamentals</h4>
+</div>
+<div class="glass-card p-4 rounded-xl border-l-4 border-secondary">
+<div class="text-secondary font-label-mono text-caption">Altair</div>
+<h4 class="font-bold">Data Science Practitioner</h4>
+</div>
+</div>
+</div>
+<div class="hidden space-y-6" id="content-achievements">
+<div class="glass-card p-6 rounded-2xl flex gap-6 items-start">
+<span class="material-symbols-outlined text-4xl text-tertiary-fixed-dim">emoji_events</span>
+<div>
+<h4 class="font-bold text-body-lg">Smart India Hackathon (SIH) 2025</h4>
+<p class="text-on-surface-variant">Participant &amp; Project Innovator working on national-level problem statements.</p>
+</div>
+</div>
+<div class="glass-card p-6 rounded-2xl flex gap-6 items-start">
+<span class="material-symbols-outlined text-4xl text-primary-fixed-dim">rocket_launch</span>
+<div>
+<h4 class="font-bold text-body-lg">WebSprint RIT 2026</h4>
+<p class="text-on-surface-variant">Technical leadership and development excellence during the campus hackathon.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Connect Section -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto py-24 fade-in-section" id="connect">
+<div class="grid md:grid-cols-2 gap-12 bg-surface-container-low/50 backdrop-blur-2xl rounded-3xl p-12 border border-white/5">
+<div>
+<h2 class="font-display-lg text-headline-md mb-8">Get In Touch</h2>
+<p class="text-on-surface-variant font-body-lg mb-12">I'm currently looking for new opportunities in Software Engineering. Whether you have a question or just want to say hi, my inbox is always open.</p>
+<div class="space-y-6">
+<div class="flex items-center gap-4 group">
+<div class="w-12 h-12 rounded-full glass-card flex items-center justify-center group-hover:bg-primary-fixed-dim/20 group-hover:text-primary-fixed-dim transition-all">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<div class="text-caption font-label-mono text-on-surface-variant uppercase">Email</div>
+<div class="font-bold">vrushalipatil8240@gmail.com</div>
+</div>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-12 h-12 rounded-full glass-card flex items-center justify-center group-hover:bg-secondary/20 group-hover:text-secondary transition-all">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<div class="text-caption font-label-mono text-on-surface-variant uppercase">Phone</div>
+<div class="font-bold">+91 9067050151</div>
+</div>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-12 h-12 rounded-full glass-card flex items-center justify-center group-hover:bg-primary-fixed-dim/20 group-hover:text-primary-fixed-dim transition-all">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<div class="text-caption font-label-mono text-on-surface-variant uppercase">Location</div>
+<div class="font-bold">Sangli, Maharashtra, India</div>
+</div>
+</div>
+</div>
+</div>
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="font-label-mono text-caption uppercase text-on-surface-variant">Name</label>
+<input class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary-fixed-dim focus:border-transparent outline-none transition-all placeholder:text-white/20" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-mono text-caption uppercase text-on-surface-variant">Email</label>
+<input class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary-fixed-dim focus:border-transparent outline-none transition-all placeholder:text-white/20" placeholder="john@example.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-mono text-caption uppercase text-on-surface-variant">Message</label>
+<textarea class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary-fixed-dim focus:border-transparent outline-none transition-all placeholder:text-white/20" placeholder="Your message here..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary-container text-on-primary-container py-4 rounded-xl font-bold glow-button active:scale-95 transition-all">Send Transmission</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest/80 backdrop-blur-2xl border-t border-white/5 rounded-t-xl mt-24">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop py-12 gap-8 max-w-container-max mx-auto">
+<div class="space-y-2 text-center md:text-left">
+<span class="font-display-lg text-body-lg font-bold text-primary">Vrushali Patil</span>
+<p class="font-body-md text-on-surface-variant">© 2024 Vrushali Patil. Built with precision.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-on-surface-variant hover:text-secondary transition-transform hover:translate-y-[-2px] flex items-center gap-2" href="#">
+<span class="font-body-md">GitHub</span>
+</a>
+<a class="text-on-surface-variant hover:text-secondary transition-transform hover:translate-y-[-2px] flex items-center gap-2" href="#">
+<span class="font-body-md">LinkedIn</span>
+</a>
+<a class="text-on-surface-variant hover:text-secondary transition-transform hover:translate-y-[-2px] flex items-center gap-2" href="#">
+<span class="font-body-md">Twitter</span>
+</a>
+<a class="text-on-surface-variant hover:text-secondary transition-transform hover:translate-y-[-2px] flex items-center gap-2" href="#">
+<span class="font-body-md">Resume</span>
+</a>
+</div>
+</div>
+</footer>
+<script>
+        // Tab switching logic
+        function switchTab(tabId) {
+            const tabs = ['education', 'certifications', 'achievements'];
+            tabs.forEach(t => {
+                document.getElementById('content-' + t).classList.add('hidden');
+                document.getElementById('tab-' + t).classList.remove('tab-active');
+                document.getElementById('tab-' + t).classList.add('text-on-surface-variant');
+            });
+            document.getElementById('content-' + tabId).classList.remove('hidden');
+            document.getElementById('tab-' + tabId).classList.add('tab-active');
+            document.getElementById('tab-' + tabId).classList.remove('text-on-surface-variant');
+        }
+
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in-section').forEach(section => {
+            observer.observe(section);
+        });
+
+        // 3D Tilt Effect
+        document.querySelectorAll('.tilt-card').forEach(card => {
+            const inner = card.querySelector('.tilt-card-inner');
+            card.addEventListener('mousemove', e => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                const rotateX = (y - centerY) / 20;
+                const rotateY = (centerX - x) / 20;
+
+                inner.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+            });
+
+            card.addEventListener('mouseleave', () => {
+                inner.style.transform = 'rotateX(0deg) rotateY(0deg)';
+            });
+        });
+    </script>
+</body></html>
